@@ -1,17 +1,17 @@
 {
   "portalUrl": "https://ryu-dongsoo.github.io/ooyoo/",
   "version": "2.0",
-  "lastActive": "office",
-  "updatedAt": "2026-11-25T07:14:15.939Z",
+  "lastActive": "home",
+  "updatedAt": "2026-11-30T10:02:23.279Z",
   "targets": {
     "home": {
       "name": "집 우유 🏠",
       "hostname": "DAVID-HOME",
-      "cloudflareUrl": "https://bought-fuji-knows-veterinary.trycloudflare.com",
+      "cloudflareUrl": "https://coastal-founded-jungle-blair.trycloudflare.com",
       "tailscaleUrl": "https://david-home.tail2b3b34.ts.net",
       "localUrl": "http://172.30.1.71:8081",
-      "primaryUrl": "https://bought-fuji-knows-veterinary.trycloudflare.com",
-      "updatedAt": "2026-11-18T08:26:19.586Z"
+      "primaryUrl": "https://coastal-founded-jungle-blair.trycloudflare.com",
+      "updatedAt": "2026-11-30T10:02:23.279Z"
     },
     "office": {
       "name": "연구실 우유 🔬",
@@ -23,9 +23,9 @@
       "updatedAt": "2026-11-25T07:14:15.939Z"
     }
   },
-  "cloudflareUrl": "https://before-relevant-formation-interactive.trycloudflare.com",
+  "cloudflareUrl": "https://coastal-founded-jungle-blair.trycloudflare.com",
   "tailscaleUrl": "https://david-home.tail2b3b34.ts.net",
-  "localUrl": "http://192.168.0.51:8081",
-  "primaryUrl": "https://before-relevant-formation-interactive.trycloudflare.com",
-  "hostname": "DESKTOP-8OEVML0"
+  "localUrl": "http://172.30.1.71:8081",
+  "primaryUrl": "https://coastal-founded-jungle-blair.trycloudflare.com",
+  "hostname": "DAVID-HOME"
 }

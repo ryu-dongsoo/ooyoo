@@ -2,7 +2,7 @@
   "portalUrl": "https://ryu-dongsoo.github.io/ooyoo/",
   "version": "2.0",
   "lastActive": "office",
-  "updatedAt": "2026-12-29T04:36:29.178Z",
+  "updatedAt": "2026-12-29T04:37:10.483Z",
   "targets": {
     "home": {
       "name": "집 우유 🏠",
@@ -16,16 +16,16 @@
     "office": {
       "name": "연구실 우유 🔬",
       "hostname": "DESKTOP-8OEVML0",
-      "cloudflareUrl": "https://bought-fuji-knows-veterinary.trycloudflare.com",
+      "cloudflareUrl": "https://accountability-comparable-treatments-plenty.trycloudflare.com",
       "tailscaleUrl": "https://david-home.tail2b3b34.ts.net",
       "localUrl": "http://192.168.0.51:8081",
-      "primaryUrl": "https://bought-fuji-knows-veterinary.trycloudflare.com",
-      "updatedAt": "2026-12-29T04:36:29.177Z"
+      "primaryUrl": "https://accountability-comparable-treatments-plenty.trycloudflare.com",
+      "updatedAt": "2026-12-29T04:37:10.483Z"
     }
   },
-  "cloudflareUrl": "https://bought-fuji-knows-veterinary.trycloudflare.com",
+  "cloudflareUrl": "https://accountability-comparable-treatments-plenty.trycloudflare.com",
   "tailscaleUrl": "https://david-home.tail2b3b34.ts.net",
   "localUrl": "http://192.168.0.51:8081",
-  "primaryUrl": "https://bought-fuji-knows-veterinary.trycloudflare.com",
+  "primaryUrl": "https://accountability-comparable-treatments-plenty.trycloudflare.com",
   "hostname": "DESKTOP-8OEVML0"
 }
